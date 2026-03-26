@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Полное сравнение антиплагиатов: Антиплагиат.ВУЗ, Etxt, Turnitin. Обзор функций, цен, точности проверки и рекомендации по выбору.">
+    <title>AntiPlagiarism Compare | Полный обзор и сравнение антиплагиатов 2025</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(145deg, #f0f9ff 0%, #e6f4fe 100%);
+            color: #0a2b3e;
+            scroll-behavior: smooth;
+            line-height: 1.5;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #cfe3f2;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2c7da0;
+            border-radius: 10px;
+        }
+
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.85);
+            box-shadow: 0 8px 20px rgba(0, 30, 50, 0.08);
+            border-bottom: 1px solid rgba(44, 125, 160, 0.2);
+            padding: 0.9rem 2rem;
+        }
+
+        .nav-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #166d8f, #2a9d8f);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo i {
+            background: none;
+            color: #2c7da0;
+            font-size: 1.8rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 600;
+            color: #145c7a;
+            transition: 0.25s;
+            font-size: 1.05rem;
+            padding: 0.5rem 0;
+            border-bottom: 2px solid transparent;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            color: #0f4b64;
+            border-bottom-color: #2c7da0;
+        }
+
+        .menu-toggle {
+            display: none;
+            font-size: 1.8rem;
+            color: #1f6e8c;
+            cursor: pointer;
+        }
+
+        .container {
+            max-width: 1250px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        section {
+            margin-bottom: 3rem;
+            scroll-margin-top: 85px;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: linear-gradient(120deg, #166d8f, #2389ae);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            display: inline-block;
+        }
+
+        .section-sub {
+            color: #2c6e8f;
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+            border-left: 4px solid #2c7da0;
+            padding-left: 1rem;
+        }
+
+        .compare-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(2px);
+            border-radius: 2rem;
+            box-shadow: 0 20px 35px -12px rgba(0, 70, 90, 0.15);
+            padding: 1.8rem 1.5rem;
+            flex: 1 1 300px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(44, 125, 160, 0.25);
+            text-align: center;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 28px 40px -16px rgba(24, 105, 133, 0.25);
+            background: white;
+        }
+        .card-icon {
+            margin-bottom: 1rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 80px;
+        }
+        .card-icon img {
+            max-width: 70px;
+            max-height: 70px;
+            object-fit: contain;
+        }
+        .card h3 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+        .rating {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin: 0.8rem 0;
+            color: #f4b942;
+        }
+        .feature-list {
+            margin: 1rem 0;
+            list-style: none;
+            text-align: left;
+        }
+        .feature-list li {
+            margin: 0.6rem 0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .feature-list i.fa-check-circle {
+            color: #2a9d8f;
+        }
+        .feature-list i.fa-times-circle {
+            color: #e76f51;
+        }
+        .price {
+            font-weight: 800;
+            font-size: 1.3rem;
+            margin: 1rem 0 0.5rem;
+            color: #0f4b64;
+        }
+
+        .info-block {
+            background: linear-gradient(135deg, rgba(44, 125, 160, 0.08), rgba(42, 157, 143, 0.08));
+            border-radius: 1.5rem;
+            padding: 2rem;
+            margin: 2rem 0;
+        }
+
+        .info-block h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #166d8f;
+        }
+
+        .info-block p {
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .tips-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        .tip-item {
+            flex: 1 1 250px;
+            background: white;
+            padding: 1.2rem;
+            border-radius: 1.2rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+        }
+        .tip-item:hover {
+            transform: translateY(-3px);
+        }
+        .tip-item i {
+            font-size: 2rem;
+            color: #2c7da0;
+            margin-bottom: 0.8rem;
+        }
+        .tip-item h4 {
+            margin-bottom: 0.5rem;
+            color: #145c7a;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+            border-radius: 1.8rem;
+            background: rgba(255, 255, 255, 0.7);
+            padding: 0.2rem;
+            margin: 1.5rem 0;
+        }
+        .feature-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 1rem;
+        }
+        .feature-table th, .feature-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid rgba(44, 125, 160, 0.2);
+        }
+        .feature-table th {
+            background: #d9eef9;
+            font-weight: 700;
+            color: #145c7a;
+        }
+        .feature-table tr:hover {
+            background: rgba(44, 125, 160, 0.05);
+        }
+        .check-yes { color: #2a9d8f; font-weight: bold; }
+        .check-no { color: #e76f51; }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: space-between;
+            margin-top: 1.5rem;
+        }
+        .gallery-card {
+            flex: 1 1 280px;
+            background: white;
+            border-radius: 1.5rem;
+            overflow: hidden;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+        }
+        .gallery-card:hover {
+            transform: translateY(-5px);
+        }
+        .gallery-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+        .gallery-card p {
+            padding: 1rem;
+            font-weight: 500;
+            text-align: center;
+        }
+
+        /* FAQ стили - активные кнопки с аккордеоном */
+        .faq-item {
+            background: white;
+            border-radius: 1rem;
+            margin-bottom: 1rem;
+            overflow: hidden;
+            transition: all 0.2s;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .faq-item:hover {
+            box-shadow: 0 4px 12px rgba(44, 125, 160, 0.15);
+        }
+        .faq-question {
+            font-weight: 700;
+            font-size: 1.1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #145c7a;
+            padding: 1.2rem;
+            background: white;
+            transition: background 0.2s;
+        }
+        .faq-item:hover .faq-question {
+            background: #f0f9ff;
+        }
+        .faq-question i {
+            transition: transform 0.3s ease;
+            color: #2c7da0;
+            font-size: 1rem;
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            padding: 0 1.2rem;
+            color: #2c6e8f;
+            line-height: 1.6;
+            background: #fafeff;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding: 0 1.2rem 1.2rem 1.2rem;
+        }
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+
+        .comparison-illustration {
+            margin-top: 2rem;
+            text-align: center;
+        }
+        .comparison-illustration img {
+            max-width: 100%;
+            border-radius: 1.2rem;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background: linear-gradient(135deg, #cde3ef60, #b9d6e860);
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+            border-top: 1px solid #b9d6e8;
+            color: #2c6e8f;
+        }
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .footer-name {
+            margin-top: 0.8rem;
+            font-size: 1rem;
+            font-weight: 500;
+            color: #166d8f;
+            letter-spacing: 0.5px;
+        }
+        .footer-name i {
+            margin-right: 6px;
+            color: #2c7da0;
+        }
+        
+        @media (max-width: 780px) {
+            .nav-links {
+                display: none;
+                width: 100%;
+                flex-direction: column;
+                align-items: center;
+                padding: 1rem 0;
+                gap: 1rem;
+            }
+            .nav-links.show { display: flex; }
+            .menu-toggle { display: block; }
+            h2 { font-size: 1.8rem; }
+            .faq-question { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">
+            <i class="fas fa-shield-alt"></i> 
+            <span>AntiPlag.io</span>
+        </div>
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home" class="nav-link active">Главная</a></li>
+            <li><a href="#comparison" class="nav-link">Сравнение</a></li>
+            <li><a href="#details" class="nav-link">Характеристики</a></li>
+            <li><a href="#tips" class="nav-link">Советы</a></li>
+            <li><a href="#gallery" class="nav-link">Галерея</a></li>
+            <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main>
+    <section id="home">
+        <div class="container">
+            <div style="text-align: center; padding: 1rem 0 2rem;">
+                <h1 style="font-size: 3rem; font-weight: 800; background: linear-gradient(130deg, #136b8c, #48b5a0); -webkit-background-clip: text; background-clip: text; color: transparent;">Сравнение антиплагиатов 2025</h1>
+                <p style="font-size: 1.2rem; max-width: 800px; margin: 1rem auto; color: #2c607b;">Антиплагиат — это не просто поиск совпадений. Современные системы используют ИИ, анализ синонимии, проверку по миллиардам источников. Мы сравнили лучшие сервисы, чтобы вы могли сделать правильный выбор.</p>
+                <div style="margin-top: 1.5rem;">
+                    <i class="fas fa-chart-line" style="color:#2c7da0; font-size: 2rem; margin: 0 8px;"></i>
+                    <i class="fas fa-robot" style="color:#2c7da0; font-size: 2rem; margin: 0 8px;"></i>
+                    <i class="fas fa-file-alt" style="color:#2c7da0; font-size: 2rem; margin: 0 8px;"></i>
+                    <i class="fas fa-database" style="color:#2c7da0; font-size: 2rem; margin: 0 8px;"></i>
+                </div>
+            </div>
+            
+            <div class="info-block">
+                <h3><i class="fas fa-info-circle"></i> Почему важно выбирать правильный антиплагиат?</h3>
+                <p>В 2025 году требования к уникальности текстов ужесточились. Вузы используют модуль поиска заимствований в открытых источниках и диссертационных базах. Коммерческие организации проверяют тексты на SEO-уникальность. Международные журналы требуют проверку через Turnitin. Мы проанализировали все ключевые параметры: точность обнаружения перефразирования, скорость обработки, глубину поиска и стоимость.</p>
+                <p><strong>🔍 Важно:</strong> Нет универсального антиплагиата, который подходит для всех задач. Студенту нужно одно, копирайтеру — другое, а исследователю — третье. Наш гид поможет вам сориентироваться.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="comparison">
+        <div class="container">
+            <h2><i class="fas fa-balance-scale"></i> Сравнение лидеров рынка</h2>
+            <div class="section-sub">Детальный обзор трех самых популярных систем проверки уникальности в 2025 году</div>
+            <div class="compare-grid">
+                <div class="card">
+                    <div class="card-icon">
+                        <img src="logo_vuz.png" alt="Антиплагиат.ВУЗ логотип" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-university\' style=\'font-size: 3rem; color:#2c7da0;\'></i>'">
+                    </div>
+                    <h3>Антиплагиат.ВУЗ</h3>
+                    <div class="rating">
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                        <span>4.7 / 5</span>
+                    </div>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> Глубокая проверка модулями</li>
+                        <li><i class="fas fa-check-circle"></i> База диссертаций и НИИ</li>
+                        <li><i class="fas fa-check-circle"></i> Поиск по открытым интернет-источникам</li>
+                        <li><i class="fas fa-check-circle"></i> Цитирование и самоцитирование</li>
+                        <li><i class="fas fa-times-circle"></i> Интерфейс сложноват для новичков</li>
+                    </ul>
+                    <div class="price">от 350₽ / проверка</div>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <img src="logo_etxt.png" alt="Etxt логотип" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-file-signature\' style=\'font-size: 3rem; color:#2c7da0;\'></i>'">
+                    </div>
+                    <h3>Etxt</h3>
+                    <div class="rating">
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <span>4.9 / 5</span>
+                    </div>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> Бесплатная проверка до 10 000 символов</li>
+                        <li><i class="fas fa-check-circle"></i> Детальный отчет с выделением заимствований</li>
+                        <li><i class="fas fa-check-circle"></i> Поиск синонимических замен</li>
+                        <li><i class="fas fa-check-circle"></i> Удобный интерфейс</li>
+                        <li><i class="fas fa-check-circle"></i> API для интеграции</li>
+                    </ul>
+                    <div class="price">бесплатно / до 10к символов</div>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <img src="logo_turnitin.png" alt="Turnitin логотип" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-globe\' style=\'font-size: 3rem; color:#2c7da0;\'></i>'">
+                    </div>
+                    <h3>Turnitin</h3>
+                    <div class="rating">
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <span>5.0 / 5</span>
+                    </div>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> Крупнейшая международная база</li>
+                        <li><i class="fas fa-check-circle"></i> AI-детектор (ChatGPT и аналоги)</li>
+                        <li><i class="fas fa-check-circle"></i> Анализ перефразирования</li>
+                        <li><i class="fas fa-check-circle"></i> Признание во всем мире</li>
+                        <li><i class="fas fa-times-circle"></i> Доступ только через учебные заведения</li>
+                    </ul>
+                    <div class="price">по запросу / лицензия</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="details">
+        <div class="container">
+            <h2><i class="fas fa-table-list"></i> Детальные характеристики</h2>
+            <div class="section-sub">Сравнение по ключевым критериям: поиск, ИИ-анализ, API, скорость</div>
+            <div class="table-wrapper">
+                <table class="feature-table">
+                    <thead><tr><th>Параметр</th><th>Антиплагиат.ВУЗ</th><th>Etxt</th><th>Turnitin</th> </thead>
+                    <tbody>
+                        <tr><td>Проверка по открытым источникам</td><td class="check-yes"><i class="fas fa-check-circle"></i> Да (расширенная)</td><td class="check-yes"><i class="fas fa-check-circle"></i> Да</td><td class="check-yes"><i class="fas fa-check-circle"></i> Да (глобальная)</td></tr>
+                        <tr><td>Модуль поиска заимствований в коде</td><td class="check-no"><i class="fas fa-times-circle"></i> Нет</td><td class="check-yes"><i class="fas fa-check-circle"></i> Частично</td><td class="check-no"><i class="fas fa-times-circle"></i> Нет</td></tr>
+                        <tr><td>Поддержка API для интеграции</td><td class="check-yes"><i class="fas fa-check-circle"></i> Платная</td><td class="check-yes"><i class="fas fa-check-circle"></i> Бесплатный тест</td><td class="check-yes"><i class="fas fa-check-circle"></i> Корпоративный</td></tr>
+                        <tr><td>Проверка на ИИ-текст (ChatGPT)</td><td class="check-yes">beta-версия</td><td class="check-no">нет</td><td class="check-yes"><i class="fas fa-check-circle"></i> Да (AI detector)</td></tr>
+                        <tr><td>Максимальный объем (символов)</td><td>до 200 000</td><td>до 20 000 (беспл.)</td><td>зависит от лицензии</td></tr>
+                        <tr><td>Скорость проверки (10 000 символов)</td><td>~15 секунд</td><td>~5 секунд</td><td>~10 секунд</td></tr>
+                        <tr><td>Формат выгрузки отчета</td><td>PDF, DOCX, XLSX</td><td>PDF, HTML, CSV</td><td>PDF, оригинальный формат</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="comparison-illustration">
+                <img src="table_compare.png" alt="Сравнительная инфографика антиплагиатов" onerror="this.style.display='none'">
+            </div>
+        </div>
+    </section>
+
+    <section id="tips">
+        <div class="container">
+            <h2><i class="fas fa-lightbulb"></i> Как выбрать антиплагиат?</h2>
+            <div class="section-sub">Практические рекомендации для разных целей</div>
+            
+            <div class="tips-grid">
+                <div class="tip-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h4>Для студентов</h4>
+                    <p>Если ваш вуз использует Антиплагиат.ВУЗ, проверяйте именно в нем. Обратите внимание на модули поиска: "Интернет", "Диссертации" и "Коллекция eLIBRARY".</p>
+                </div>
+                <div class="tip-item">
+                    <i class="fas fa-pen-fancy"></i>
+                    <h4>Для копирайтеров</h4>
+                    <p>Etxt — идеальный выбор. Бесплатная проверка до 10 000 знаков, понятный отчет, выделение цветом заимствований. Для больших объемов есть платные пакеты.</p>
+                </div>
+                <div class="tip-item">
+                    <i class="fas fa-flask"></i>
+                    <h4>Для научных работ</h4>
+                    <p>Turnitin — международный стандарт. Если вы публикуетесь в зарубежных журналах, без него не обойтись. Также подойдет расширенная версия Антиплагиат.ВУЗ.</p>
+                </div>
+                <div class="tip-item">
+                    <i class="fas fa-building"></i>
+                    <h4>Для бизнеса</h4>
+                    <p>Используйте API-интеграцию. Etxt предлагает недорогой API, Антиплагиат.ВУЗ — корпоративные тарифы для автоматической проверки контента.</p>
+                </div>
+            </div>
+
+            <div class="info-block">
+                <h3><i class="fas fa-chart-simple"></i> Ключевые критерии выбора</h3>
+                <p><strong>1. Точность обнаружения заимствований.</strong> Лучшие системы находят не только точные совпадения, но и перефразированные фрагменты. Turnitin и Антиплагиат.ВУЗ лидируют в этом направлении.</p>
+                <p><strong>2. База источников.</strong> Чем больше база, тем выше качество проверки. Turnitin имеет доступ к миллиардам научных работ, Etxt хорошо ищет в открытом интернете.</p>
+                <p><strong>3. Дополнительные функции.</strong> AI-детектор, анализ цитирований, проверка на синонимию — важные опции для серьезных проектов.</p>
+                <p><strong>4. Стоимость.</strong> Etxt — лучший бесплатный вариант для базовой проверки. Для сложных задач инвестиции в платные сервисы оправданы.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <div class="container">
+            <h2><i class="fas fa-images"></i> Галерея интерфейсов</h2>
+            <div class="section-sub">Как выглядят отчеты и рабочие панели популярных антиплагиатов</div>
+            
+            <div class="gallery">
+                <div class="gallery-card">
+                    <img class="gallery-img" src="screenshot_vuz.jpg" alt="Интерфейс Антиплагиат.ВУЗ" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%22200%22%20viewBox%3D%220%200%20400%20200%22%3E%3Crect%20width%3D%22400%22%20height%3D%22200%22%20fill%3D%22%23e2f0f7%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-size%3D%2214%22%20text-anchor%3D%22middle%22%20fill%3D%22%232c7da0%22%3E%D0%92%D1%81%D1%82%D0%B0%D0%B2%D1%8C%D1%82%D0%B5%20screenshot_vuz.jpg%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                    <p>🔍 Отчет Антиплагиат.ВУЗ — детализированный процент цитирования и цветовая маркировка заимствований</p>
+                </div>
+                <div class="gallery-card">
+                    <img class="gallery-img" src="screenshot_etxt.jpg" alt="Интерфейс Etxt" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%22200%22%20viewBox%3D%220%200%20400%20200%22%3E%3Crect%20width%3D%22400%22%20height%3D%22200%22%20fill%3D%22%23e2f0f7%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-size%3D%2214%22%20text-anchor%3D%22middle%22%20fill%3D%22%232c7da0%22%3E%D0%92%D1%81%D1%82%D0%B0%D0%B2%D1%8C%D1%82%D0%B5%20screenshot_etxt.jpg%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                    <p>📊 Etxt антиплагиат — пример отчета с цветовой разметкой и ссылками на источники</p>
+                </div>
+                <div class="gallery-card">
+                    <img class="gallery-img" src="screenshot_turnitin.jpg" alt="Интерфейс Turnitin" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%22200%22%20viewBox%3D%220%200%20400%20200%22%3E%3Crect%20width%3D%22400%22%20height%3D%22200%22%20fill%3D%22%23e2f0f7%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-size%3D%2214%22%20text-anchor%3D%22middle%22%20fill%3D%22%232c7da0%22%3E%D0%92%D1%81%D1%82%D0%B0%D0%B2%D1%8C%D1%82%D0%B5%20screenshot_turnitin.jpg%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                    <p>🌍 Turnitin — международная система с детектором ИИ-текста и глобальной базой источников</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ с аккордеоном: при открытии нового, предыдущий закрывается -->
+    <section id="faq">
+        <div class="container">
+            <h2><i class="fas fa-question-circle"></i> Часто задаваемые вопросы</h2>
+            <div class="section-sub">Нажмите на любой вопрос, чтобы увидеть ответ (открывается только один вопрос)</div>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>❓ Какой антиплагиат самый точный?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">Точность зависит от задачи. Для научных работ и диссертаций лидирует Turnitin и Антиплагиат.ВУЗ (расширенная версия). Для SEO-текстов и копирайтинга лучше всего подходит Etxt, который хорошо ищет в открытом интернете. В 2025 году Turnitin также добавил мощный AI-детектор, что делает его лучшим для проверки текстов, созданных нейросетями. Рекомендуем комбинировать 2-3 сервиса для максимальной объективности.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>❓ Можно ли обойти антиплагиат?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">Современные системы антиплагиата используют сложные алгоритмы, которые находят не только точные совпадения, но и перефразирования, замену слов синонимами, перестановку предложений. Лучший способ получить высокую уникальность — качественное переписывание текста своими словами с глубоким пониманием темы. Использование "серых" методов (замена букв, микрошрифты, вставка невидимого текста) легко определяется и может привести к блокировке работы или отчислению из вуза. Честное повышение уникальности через глубокую переработку материала — единственный надежный способ.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>❓ Что такое модуль поиска и зачем он нужен?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">Модули поиска — это отдельные базы данных, которые проверяет антиплагиат. Например: "Интернет" (поиск в открытых источниках), "Диссертации" (проверка по базе диссертаций РГБ), "Коллекция eLIBRARY" (научные статьи из РИНЦ), "Модуль цитирования" (анализ корректности оформления ссылок). Чем больше модулей использует система, тем глубже и качественнее проверка. Для студентов и исследователей критически важно, чтобы были подключены все доступные модули.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>❓ Какой процент уникальности считается хорошим?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">Для студенческих работ (курсовые, дипломы) обычно требуется 70-85% уникальности в зависимости от вуза. Для диссертаций требования строже — от 85%. Для SEO-статей и копирайтинга оптимально 95-100% уникальности, так как поисковые системы могут понижать в выдаче тексты с заимствованиями. Для научных публикаций в журналах ВАК требуется 80-85%. Важно помнить, что разные антиплагиаты могут показывать разные проценты из-за различий в базах и алгоритмах.</div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>❓ Бесплатные антиплагиаты работают так же хорошо, как платные?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">Бесплатные версии (как Etxt онлайн, Advego, Text.ru) хорошо подходят для базовой проверки текстов, но имеют ограничения: меньшая глубина поиска, отсутствие проверки по закрытым базам (диссертации, научные статьи), меньшее количество модулей. Платные системы (Антиплагиат.ВУЗ, Turnitin) используют расширенные базы и более сложные алгоритмы, что критически важно для официальных проверок в вузах и научных журналах. Для быстрой проверки статей подойдут бесплатные сервисы, для ответственных работ — только платные.</div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <p><i class="fas fa-copyright"></i> 2025 AntiPlag.io — независимый рейтинг антиплагиатов. Все данные обновлены.</p>
+        <p style="margin-top: 10px; font-size: 0.85rem;">Современные инструменты для проверки уникальности: выбирай осознанно ✨</p>
+        <div class="footer-name">
+            <i class="fas fa-user-astronaut"></i> Разработчик: Черникова Людмила Алексеевна
+        </div>
+    </div>
+</footer>
+
+<script>
+    // ========== МОБИЛЬНОЕ МЕНЮ ==========
+    const menuToggle = document.getElementById('mobile-menu');
+    const navLinks = document.getElementById('nav-links');
+    if(menuToggle) {
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('show');
+        });
+    }
+
+    // ========== АКТИВНАЯ ССЫЛКА ПРИ СКРОЛЛЕ ==========
+    const sections = document.querySelectorAll('section');
+    const navItems = document.querySelectorAll('.nav-link');
+    
+    function setActiveLink() {
+        let current = '';
+        const scrollPos = window.scrollY + 100;
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.clientHeight;
+            if(scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
+                current = section.getAttribute('id');
+            }
+        });
+        navItems.forEach(item => {
+            item.classList.remove('active');
+            const href = item.getAttribute('href')?.substring(1);
+            if(href === current) {
+                item.classList.add('active');
+            }
+        });
+    }
+    
+    window.addEventListener('scroll', setActiveLink);
+    window.addEventListener('load', setActiveLink);
+    
+    // ========== ПЛАВНЫЙ СКРОЛЛ ПО МЕНЮ ==========
+    document.querySelectorAll('.nav-link').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href').substring(1);
+            const targetElement = document.getElementById(targetId);
+            if(targetElement) {
+                targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                if(navLinks.classList.contains('show')) {
+                    navLinks.classList.remove('show');
+                }
+            }
+        });
+    });
+    
+    // ========== АНИМАЦИЯ ПОЯВЛЕНИЯ КАРТОЧЕК ==========
+    const cards = document.querySelectorAll('.card, .gallery-card, .tip-item');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0px)';
+            }
+        });
+    }, { threshold: 0.1 });
+    cards.forEach(card => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(20px)';
+        card.style.transition = 'opacity 0.5s ease, transform 0.4s ease';
+        observer.observe(card);
+    });
+    
+    // ========== АККОРДЕОН ДЛЯ FAQ ==========
+    // При нажатии на новый вопрос, предыдущий автоматически сворачивается
+    const faqItems = document.querySelectorAll('.faq-item');
+    
+    faqItems.forEach(item => {
+        item.style.cursor = 'pointer';
+        
+        item.addEventListener('click', function(e) {
+            // Проверяем, открыт ли текущий вопрос
+            const isActive = this.classList.contains('active');
+            
+            // Сначала закрываем все вопросы
+            faqItems.forEach(otherItem => {
+                otherItem.classList.remove('active');
+            });
+            
+            // Если текущий вопрос не был открыт, открываем его
+            if (!isActive) {
+                this.classList.add('active');
+            }
+            // Если был открыт, то он закрывается (так как мы удалили класс active у всех)
+        });
+    });
+</script>
+</body>
+</html>
